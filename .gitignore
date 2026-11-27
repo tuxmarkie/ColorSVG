@@ -1,0 +1,47 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Application output
+output/
+
+# Build directories
+build/
+dist/
+build-dir/
+build-appimage/
+.flatpak-builder/
+flatpak-source/
+
+# Distribution packages
+*.AppImage
+*.flatpak
+*.exe
+*.msi
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Old application backups
+app/main-backup.py
+app/main-old.py
+app/main_advanced.py
+app/main_backup.py
+app/main_before_*.py
+app/main_compact_backup.py
+app/main_large.py
+app/main_stable.py
+app/working-version.py
+
+# Linux packaging - maintained separately
+flatpak/
+packaging/

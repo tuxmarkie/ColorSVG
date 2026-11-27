@@ -1,0 +1,49 @@
+# ColorSVG — Third-party software acknowledgements
+
+ColorSVG uses the following independent open-source projects. Their names,
+copyrights and licences belong to their respective authors and maintainers.
+
+## PySide6 and Qt
+
+- Project: https://doc.qt.io/qtforpython/
+- Qt licensing information: https://www.qt.io/licensing/
+- PySide6 follows the Qt licensing model. Qt's open-source distribution
+  includes LGPLv3 and GPLv3 components; some Qt modules are GPL-only.
+- The exact PySide6/Qt versions and modules included in a release must be
+  audited. Include the corresponding licence texts, copyright notices and
+  other notices required by those components. For LGPL components, comply
+  with the applicable relinking and source-code obligations.
+
+## VTracer
+
+- Project: https://github.com/visioncortex/vtracer
+- The VTracer repository identifies its project licence as MIT.
+- The Python binding package metadata identifies `MIT OR Apache-2.0`.
+- The exact installed package version and its distribution metadata must be
+  checked before publishing a binary. Preserve the copyright and licence
+  notices that accompany that exact release.
+
+## Pillow
+
+- Project: https://python-pillow.org/
+- Pillow 13.0.0 licence expression: MIT-CMU.
+- Pillow's own documentation identifies the MIT-CMU licence:
+  https://pillow.readthedocs.io/en/stable/about.html
+- Preserve the copyright and licence notices distributed with the exact
+  Pillow release used in a binary package.
+
+## Python
+
+- Project: https://www.python.org/
+- Python licence: Python Software Foundation License (PSF License).
+- Python's licence and notices apply to the Python runtime itself where it is
+  bundled or redistributed. See https://docs.python.org/3/license.html.
+
+## Important release note
+
+This file is an acknowledgement and release checklist, not a substitute for
+the individual third-party licence texts. Before publishing an AppImage,
+Flatpak or Flathub build, inspect the exact dependency versions and the
+runtime/bundled files, then include every applicable licence and notice.
+Qt in particular has component-specific obligations. Do not assume that
+listing a dependency here alone satisfies those obligations.

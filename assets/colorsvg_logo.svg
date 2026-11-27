@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<defs>
+ <linearGradient id="spectrum" x1="25" y1="270" x2="290" y2="40" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#00d7f5"/><stop offset=".2" stop-color="#2878ff"/>
+  <stop offset=".4" stop-color="#9852ff"/><stop offset=".6" stop-color="#ec43b9"/>
+  <stop offset=".8" stop-color="#ff813c"/><stop offset="1" stop-color="#ffe34d"/>
+ </linearGradient>
+ <linearGradient id="steel" x1="105" y1="260" x2="210" y2="45" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#8bcaff"/><stop offset=".5" stop-color="#fff"/>
+  <stop offset="1" stop-color="#dcecff"/>
+ </linearGradient>
+ <linearGradient id="shade" x1="130" y1="70" x2="190" y2="250" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#526d98"/><stop offset="1" stop-color="#172640"/>
+ </linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+  <feGaussianBlur stdDeviation="6" result="blur"/>
+  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+ </filter>
+</defs>
+<path d="M72 225C25 188 22 122 59 75 92 34 150 22 196 43" fill="none" stroke="url(#spectrum)" stroke-width="19" stroke-linecap="round" filter="url(#glow)"/>
+<path d="M248 95C291 137 286 205 244 247 205 286 145 292 98 269" fill="none" stroke="url(#spectrum)" stroke-width="19" stroke-linecap="round" filter="url(#glow)"/>
+<path d="M51 215C78 217 101 201 119 174 91 184 68 177 49 158 41 178 42 199 51 215Z" fill="#16d2d5"/>
+<path d="M269 106C241 105 218 121 201 148 229 138 252 145 271 164 279 144 278 123 269 106Z" fill="#ffb43b"/>
+<path d="M160 35C183 74 219 126 217 168 215 207 180 250 160 282 140 250 105 207 103 168 101 126 137 74 160 35Z" fill="url(#steel)" stroke="#111d33" stroke-width="11" stroke-linejoin="round"/>
+<path d="M160 58C176 100 191 139 190 169 189 199 171 232 160 252 149 232 131 199 130 169 129 139 144 100 160 58Z" fill="url(#shade)"/>
+<path d="M160 49V269" stroke="#eaf5ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="160" cy="151" r="16" fill="#101a2c" stroke="#f4f9ff" stroke-width="6"/>
+<path d="M160 282V299" stroke="#e8f4ff" stroke-width="8" stroke-linecap="round"/>
+<path d="M137 93C125 121 119 145 122 169" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+</svg>
